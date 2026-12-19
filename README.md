@@ -1,9 +1,4 @@
 
----
-
-## 2. `sensor-watchdog`
-
-```markdown
 # Sensor Watchdog (STM32F4 / FreeRTOS)
 
 A bare-metal embedded C demonstration running on an STM32F4 platform with **FreeRTOS**, implementing a multi-task sensor pipeline protected by a software watchdog. The demo intentionally hangs the sampling task after 12 readings to showcase automated stall detection and system reset recovery.
